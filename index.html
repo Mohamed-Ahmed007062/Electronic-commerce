@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexora - Premium Tech</title>
+    <meta name="description" content="Discover premium electronics and gadgets. Shop top tier tech easily.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="glass">
+        <nav>
+            <a href="index.html" class="logo">NEXORA</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+            </ul>
+            <a href="cart.html" class="cart-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                <span id="cart-badge" class="cart-badge">0</span>
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h1>The Future of <br>Premium Tech</h1>
+                <p>Discover our curated collection of high-end electronics. Designed for the elite, built for performance.</p>
+                <a href="products.html" class="btn btn-primary">Shop Now</a>
+            </div>
+            <div class="hero-image">
+                <img src="images/phone.png" alt="Premium Smartphone">
+            </div>
+        </section>
+
+        <section style="margin-top: 100px;">
+            <h2 class="section-title">Featured Products</h2>
+            <div class="products-grid" id="products-grid">
+                <!-- Javascript will populate this -->
+            </div>
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="products.html" class="btn btn-outline" style="padding: 1rem 3rem;">View All Products</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="glass">
+        <p>&copy; 2026 Nexora Electronics. All rights reserved.</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - Nexora</title>
+    <meta name="description" content="Review your selected premium products">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="glass">
+        <nav>
+            <a href="index.html" class="logo">NEXORA</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+            </ul>
+            <a href="cart.html" class="cart-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                <span id="cart-badge" class="cart-badge">0</span>
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <h1 class="section-title">Your Cart</h1>
+        <div class="cart-container">
+            <div class="cart-items" id="cart-items">
+                <!-- Javascript will populate this -->
+            </div>
+            
+            <div class="cart-summary glass">
+                <h3>Order Summary</h3>
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <span>Free</span>
+                </div>
+                <div class="summary-row">
+                    <span>Taxes</span>
+                    <span>Calculated at checkout</span>
+                </div>
+                <div class="summary-total">
+                    <span>Total</span>
+                    <span id="cart-summary-total">$0.00</span>
+                </div>
+                <a href="checkout.html" class="btn btn-primary checkout-btn" style="display: block; text-align: center; margin-top: 2rem;">Proceed to Checkout</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="glass">
+        <p>&copy; 2026 Nexora Electronics. All rights reserved.</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
